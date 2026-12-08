@@ -40,3 +40,10 @@ stab.dispose();
 
 ## Test page
 `index.html` is a standalone test page with the stabilizer built in. Open it in Chrome (or via GitHub Pages), pick a video, press Stabilize. It is only for testing and is not needed in MK Vision.
+
+## Page to PDF
+`page-to-pdf.html` is a standalone page-scanner: pick or snap photos of pages and get one PDF.
+- Finds the page in each photo and straightens it (drag the 4 corners to adjust).
+- Looks: Original, Scan (flattens shadows, white paper), Gray, B&W.
+- Rotate, reorder (drag or ◀ ▶), delete; page size A4 / Letter / Legal / A5 / same as photo, margin and quality.
+- The PDF is written in the browser with no libraries; nothing is uploaded.
